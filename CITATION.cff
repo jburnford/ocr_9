@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Licences per volume are in manifest/volumes.tsv. Cite the printed works by volume and page, and this repository at the commit you used."
+title: "OCR 9: The Tropical Agriculturist, Colombo, 1881–1945"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: Clifford
+    given-names: Jim
+    affiliation: "HGIS Lab, University of Saskatchewan"
+repository-code: "https://github.com/jburnford/ocr_9"
+license: CC0-1.0
+keywords:
+  - OCR
+  - Tropical Agriculturist
+  - Ceylon
+  - plantation agriculture
+  - tea
